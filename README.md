@@ -75,3 +75,4 @@ cura-landing-page/
 ---
 
 **Note**: This is a preview landing page. The actual Cura software is not yet built, but this page showcases the intended features and value proposition for real estate agents.
+# cura-landing-page
